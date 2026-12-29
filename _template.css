@@ -1,0 +1,169 @@
+/* ==========================================================================
+   PAGE-ONLY STYLES — TEMPLATE
+   --------------------------------------------------------------------------
+   • This file is loaded AFTER styles.css, only on the page that links it.
+   • Everything here starts with  pg-  ("page") so you can tell at a glance
+     it's this page's style, not a shared one.
+   • Copy this file for each new page (events.css, gallery.css …) and change
+     whatever you like — other pages won't be affected.
+   • To change something on EVERY page, edit styles.css instead.
+
+   HOW TO READ A RULE:
+       .pg-card {              ← which element(s): class="pg-card" in the HTML
+         padding: 24px;        ← property: value;   (one setting per line)
+       }
+   ========================================================================== */
+
+
+/* --------------------------------------------------------------------------
+   CHEAT SHEET — the site's shared settings (defined at the top of styles.css)
+   Use them like this:  color: var(--rose);
+   --------------------------------------------------------------------------
+   COLORS                                    SIZES
+   --cream       #FBF3E6  page background    --wrap          1120px  max page width
+   --cream-deep  #F3E3CC  alt background     --radius        12px    box corners
+   --ink         #2A231D  main text          --radius-sm     7px     small corners
+   --ink-soft    #5B5148  softer text        --radius-pill   12px    button corners
+   --rose        #C15C74  buttons, accents   --radius-photo  8px     photo corners
+   --rose-deep   #9C4560  links, labels      --shadow                soft drop shadow
+   --gold        #D6A13B  rings, highlights
+   --teal        #1F4B4A  dark panels        FONTS
+   --teal-soft   #E4EEEC  pale teal tint     --font-display  Fraunces (headings)
+   --umber       #603913  History brown      --font-body     Work Sans (text)
+   --sage        #5E7F4A  Newsletter green
+   --line        thin divider color
+   -------------------------------------------------------------------------- */
+
+
+/* ==========================================================================
+   1. HERO TINT  (optional)
+   The see-through color over the hero photo. Brown by default (styles.css).
+   Uncomment ONE block below to give this page its own tint.
+   The last number in rgba(…) = how solid: 0.6 shows lots of photo, 0.95 almost none.
+   ========================================================================== */
+
+/* Teal tint:
+.page-hero--photo .page-hero__scrim {
+  background: linear-gradient(180deg, rgba(31,75,74,0.80) 0%, rgba(31,75,74,0.92) 100%);
+}
+*/
+
+/* Rose tint:
+.page-hero--photo .page-hero__scrim {
+  background: linear-gradient(180deg, rgba(156,69,96,0.80) 0%, rgba(156,69,96,0.92) 100%);
+}
+*/
+
+/* Hero height — more padding = taller band (top, sides, bottom):
+.page-hero--photo { padding: 110px 24px 96px; }
+*/
+
+
+/* ==========================================================================
+   2. ALTERNATE BACKGROUND
+   Add  pg-alt  to any <section> to give it the darker cream color.
+   Alternating plain / pg-alt sections helps the page feel organized.
+   ========================================================================== */
+.pg-alt {
+  background: var(--cream-deep);          /* ✏️ try var(--teal-soft) for pale teal */
+}
+
+
+/* ==========================================================================
+   3. CENTERED INTRO TEXT   ( <div class="pg-intro"> )
+   ========================================================================== */
+.pg-intro {
+  max-width: 680px;                       /* ✏️ how wide the text can get (narrower = easier to read) */
+  margin: 0 auto 48px;                    /* "auto" centers it · 48px = space below it */
+  padding: 0 24px;                        /* breathing room from the screen edge on phones */
+  text-align: center;                     /* ✏️ change to left for left-aligned text */
+}
+.pg-intro h2 {
+  font-size: clamp(1.7rem, 3vw, 2.3rem); /* grows with the screen: never smaller than 1.7rem, never bigger than 2.3rem */
+}
+.pg-intro p:not(.eyebrow) {
+  color: var(--ink-soft);                 /* softer brown text, like the other pages */
+}
+.pg-intro:last-child {
+  margin-bottom: 0;                       /* no extra gap when it's the only thing in its section */
+}
+
+
+/* ==========================================================================
+   4. CARD GRID   ( <div class="pg-cards">  +  <article class="pg-card"> )
+   ========================================================================== */
+.pg-cards {
+  max-width: var(--wrap);                 /* same max width as the rest of the site */
+  margin: 0 auto;                         /* centers the grid */
+  padding: 0 24px;
+  display: grid;                          /* lines the cards up in rows and columns */
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+                                          /* ✏️ fits as many 260px-wide cards per row as there's room for.
+                                                Bigger number = fewer, wider cards. On phones: 1 per row. */
+  gap: 28px;                              /* ✏️ space between cards */
+}
+
+.pg-card {
+  background: #fff;                       /* ✏️ white card — try var(--cream-deep) */
+  border: 1px solid var(--line);          /* thin outline — delete this line for none */
+  border-radius: var(--radius);           /* rounded corners (12px) */
+  box-shadow: var(--shadow);              /* soft shadow — delete this line for flat cards */
+  overflow: hidden;                       /* keeps the picture inside the rounded corners */
+  display: flex;
+  flex-direction: column;                 /* picture on top, text below */
+  transition: transform 0.2s ease;        /* makes the hover lift smooth */
+}
+.pg-card:hover {
+  transform: translateY(-4px);            /* ✏️ lifts 4px when hovered — delete this rule for no lift */
+}
+
+.pg-card__image {
+  width: 100%;
+  aspect-ratio: 3 / 2;                    /* ✏️ picture shape: 3/2 landscape · 1/1 square · 4/5 portrait */
+  object-fit: cover;                      /* fills the shape without stretching (crops the edges) */
+}
+
+.pg-card__body {
+  padding: 24px 24px 26px;                /* ✏️ space inside the card around the text */
+  display: flex;
+  flex-direction: column;
+  gap: 8px;                               /* space between the title, text and link */
+  flex: 1;                                /* stretches so every card in a row is the same height */
+}
+.pg-card__body h3 {
+  font-size: 1.25rem;                     /* ✏️ card title size */
+  margin: 0;
+}
+.pg-card__body p {
+  color: var(--ink-soft);
+  margin: 0;
+}
+.pg-card__body .link-arrow {
+  margin-top: auto;                       /* pushes the link to the bottom so links line up across cards */
+  align-self: flex-start;                 /* link only as wide as its text */
+}
+
+
+/* ==========================================================================
+   5. YOUR CUSTOM STYLES FOR THIS PAGE
+   Add new things here. Name them pg-something and use the class in the HTML.
+   Example:
+       .pg-highlight {
+         background: var(--gold);
+         padding: 4px 10px;
+         border-radius: var(--radius-sm);
+       }
+   then in the HTML:  <span class="pg-highlight">New!</span>
+   ========================================================================== */
+
+
+
+/* ==========================================================================
+   6. PHONES & SMALL SCREENS
+   Rules inside here only apply when the screen is 720px wide or less.
+   Put phone-only tweaks for this page here.
+   ========================================================================== */
+@media (max-width: 720px) {
+  .pg-intro { margin-bottom: 36px; }      /* a bit less space on small screens */
+  .pg-cards { gap: 20px; }
+}

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>In the News — Happy Birthday Circle</title>
+    <meta name="description" content="Podcasts, articles, videos and talks about the Hill sisters and the Happy Birthday Circle.">
+    <link rel="icon" href="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/3be2e130-9b02-40bb-b678-182f1e5423e7/favicon.ico?format=100w">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <nav>
+        <div class="row nav__row">
+            <a href="index.html" class="nav__logo"><img src="assets/logo_final_hires_v2.png" alt="Happy Birthday Circle logo"></a>
+            <div class="nav__links">
+                <a href="index.html" class="nav__link">Home</a>
+                <a href="about.html" class="nav__link">About Us</a>
+                <a href="history.html" class="nav__link">History</a>
+                <a href="news.html" class="nav__link nav__link--active">News Feed</a>
+                <a href="newsletter.html" class="nav__link">Newsletter</a>
+                <a href="contact.html" class="nav__link">Contact</a>
+                <a href="https://secure.lglforms.com/form_engine/s/y7jk3tA9r-qjgYQsFVuW4A" class="btn btn--teal btn--small">Donate</a>
+            </div>
+            <button class="btn__menu" onclick="openMenu()">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+    </nav>
+    <div class="modal">
+        <button class="btn__menu btn__menu--close" onclick="closeMenu()">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <div class="modal__links">
+            <a href="index.html" class="modal__link">Home</a>
+            <a href="about.html" class="modal__link">About Us</a>
+            <a href="history.html" class="modal__link">History</a>
+            <a href="news.html" class="modal__link">News Feed</a>
+            <a href="newsletter.html" class="modal__link">Newsletter</a>
+            <a href="contact.html" class="modal__link">Contact</a>
+            <a href="https://secure.lglforms.com/form_engine/s/y7jk3tA9r-qjgYQsFVuW4A" class="modal__link modal__link--primary">Donate</a>
+        </div>
+    </div>
+    <header class="header">
+        <img src="assets/news-header.jpg" alt="" class="cover cover--sepia">
+        <div class="shade shade--blue"></div>
+        <div class="header__content">
+            <h1>Happy Birthday Circle Stories</h1>
+            <p>of our mission is to share the legacy of the Hill Sisters widely in our community and beyond. Take a look at some of the past events and news stories to learn more about our goals and the sisters&rsquo; impact.</p>
+        </div>
+    </header>
+    <main>
+        <section id="news-stories">
+            <div class="container">
+                <div class="row">
+                    <div class="stories">
+                        <a href="https://www.npr.org/podcasts/539111687/the-music-box" target="_blank" class="story story--featured">
+                            <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/b426f1db-a0b3-43ea-a2b9-e835205d179c/Screenshot+2026-09-23+122021.png?format=1000w" alt="" class="story__img">
+                            <div class="story__text">
+                                <span class="story__tag">Podcast</span>
+                                <span class="story__date">September 18, 2026</span>
+                                <h3>Happy Birthday to You: The History of the Happy Birthday Song</h3>
+                                <p>Music Box Podcast &middot; Kiana Del and Fiona Palensky</p>
+                                <span class="link">Listen here &rarr;</span>
+                            </div>
+                        </a>
+                        <a href="https://www.facebook.com/reel/2183627979084608" target="_blank" class="story">
+                            <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/36be73bf-7908-482e-ab07-65ddd05e1f6b/Screenshot+2026-07-16+110512.png?format=750w" alt="" class="story__img">
+                            <div class="story__text">
+                                <span class="story__tag">Video</span>
+                                <span class="story__date">June 27, 2026</span>
+                                <h3>Louisville Metro TV Interview</h3>
+                                <p>With Board Member Elizabeth Rightmyer</p>
+                                <span class="link">Watch it &rarr;</span>
+                            </div>
+                        </a>
+                        <a href="https://www.fraziermuseum.org/calendar/hill-sisters-happy-birthday-song" target="_blank" class="story">
+                            <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/c6d23106-5530-4ba4-9c72-ca2c14b7046f/Screenshot+2025-09-03+170959.png?format=750w" alt="" class="story__img">
+                            <div class="story__text">
+                                <span class="story__tag">Lecture</span>
+                                <span class="story__date">July 6, 2025</span>
+                                <h3>The Pioneering Hill Sisters of Louisville: The Happy Birthday Song and So Much More</h3>
+                                <p>Lecture at the Frazier Museum</p>
+                                <span class="link">Learn more &rarr;</span>
+                            </div>
+                        </a>
+                        <a href="https://www.smithsonianmag.com/author/kellie-b-gormly/" target="_blank" class="story">
+                            <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/40c213b5-c1c0-4fe4-b4a7-61f7dc3a869c/mandp.jpg?format=750w" alt="" class="story__img">
+                            <div class="story__text">
+                                <span class="story__tag">Article</span>
+                                <span class="story__date">March 7, 2024</span>
+                                <h3>The Forgotten Sisters Behind &lsquo;Happy Birthday to You&rsquo;</h3>
+                                <p>Smithsonian Magazine &middot; By Kellie B. Gormly</p>
+                                <span class="link">Read the article &rarr;</span>
+                            </div>
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=BUMA1Pnz0q0" target="_blank" class="story">
+                            <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/57463988-558e-479f-8393-44a2019fea0f/cvehillyoutube.jpg?format=750w" alt="" class="story__img">
+                            <div class="story__text">
+                                <span class="story__tag">Video</span>
+                                <span class="story__date">January 29, 2024</span>
+                                <h3>Frazier+: The Hill Sisters</h3>
+                                <p>Frazier Museum</p>
+                                <span class="link">Watch the video &rarr;</span>
+                            </div>
+                        </a>
+                        <a href="https://www.naeyc.org/resources/pubs/yc/mar2020/naeycs-first-president-patty-smith-hill" target="_blank" class="story">
+                            <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/44d68351-6b99-4f92-848c-bf014f5a5544/patty+and+mildred.jpg?format=750w" alt="" class="story__img">
+                            <div class="story__text">
+                                <span class="story__tag">Article</span>
+                                <span class="story__date">March 2020</span>
+                                <h3>Our Proud Heritage. NAEYC&rsquo;s First President: Patty Smith Hill</h3>
+                                <p>Young Children &middot; March 2020 &middot; Vol. 75, No. 1</p>
+                                <span class="link">Read the article &rarr;</span>
+                            </div>
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=y3whtVeMalo" target="_blank" class="story">
+                            <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/1f900946-46cd-4254-a1b8-26e53978e5fe/HB+video.jpg?format=750w" alt="" class="story__img">
+                            <div class="story__text">
+                                <span class="story__tag">Video</span>
+                                <span class="story__date">Jul 1, 2016</span>
+                                <h3>Happy Birthday: My campaign to liberate the people&rsquo;s song</h3>
+                                <p>Guardian Docs &middot; By: Jennifer Nelson</p>
+                                <span class="link">Watch the video &rarr;</span>
+                            </div>
+                        </a>
+                        <a href="https://happybirthdaycircle.com/s/The-Little-Loomhouse_A-Brief-History-Final-Draft2.pdf" target="_blank" class="story">
+                            <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/7724b7cc-c876-4d1b-a4bc-295077de65a4/LLH.jpg?format=750w" alt="" class="story__img">
+                            <div class="story__text">
+                                <span class="story__tag">History</span>
+                                <span class="story__date">1997 &middot; Revised 2021</span>
+                                <h3>The Little Loom House</h3>
+                                <p>A Brief History &middot; By Alice S Davidson</p>
+                                <span class="link">Download the article &rarr;</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="news-social">
+            <div class="container">
+                <div class="row">
+                    <div class="social__top">
+                        <div>
+                            <div class="label label--light"><span class="label__circle"></span>Follow along</div>
+                            <h2>From our socials</h2>
+                            <p>The latest from our Instagram and Facebook &mdash; tap a post and follow us to see more.</p>
+                        </div>
+                        <div class="social__icons">
+                            <a href="https://www.facebook.com/happybirthdaypark" class="social__icon" target="_blank" aria-label="Happy Birthday Circle on Facebook">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path transform="translate(0 -2)" d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V11H7v4h3v9h4v-9h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"></path></svg>
+                            </a>
+                            <a href="https://www.instagram.com/happybirthdaycircle/" class="social__icon" target="_blank" aria-label="Happy Birthday Circle on Instagram">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"></rect><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle><circle cx="17.3" cy="6.7" r="1.3"></circle></svg>
+                            </a>
+                            <a href="https://www.youtube.com/" class="social__icon" target="_blank" aria-label="Happy Birthday Circle on YouTube">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.5 7.2a2.8 2.8 0 0 0-2-2C18.8 4.7 12 4.7 12 4.7s-6.8 0-8.5.5a2.8 2.8 0 0 0-2 2C1 8.9 1 12 1 12s0 3.1.5 4.8a2.8 2.8 0 0 0 2 2c1.7.5 8.5.5 8.5.5s6.8 0 8.5-.5a2.8 2.8 0 0 0 2-2c.5-1.7.5-4.8.5-4.8s0-3.1-.5-4.8zM9.8 15.1V8.9l5.7 3.1z"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="social__video">
+                        <iframe src="https://www.facebook.com/plugins/video.php?show_text=true&width=340&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2183627979084608" width="340" height="620" scrolling="no" allowfullscreen loading="lazy" title="Celebrating Mildred, Facebook video"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="row footer__row">
+            <img src="assets/logo_final_hires_v2.png" alt="Happy Birthday Circle logo" class="footer__logo">
+            <div class="footer__links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="history.html">History</a>
+                <a href="news.html">News Feed</a>
+                <a href="newsletter.html">Newsletter</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer__social">
+                <a href="https://www.facebook.com/happybirthdaypark" target="_blank" aria-label="Happy Birthday Circle on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path transform="translate(0 -2)" d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V11H7v4h3v9h4v-9h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"></path></svg></a>
+                <a href="https://www.instagram.com/happybirthdaycircle/" target="_blank" aria-label="Happy Birthday Circle on Instagram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"></rect><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle><circle cx="17.3" cy="6.7" r="1.3"></circle></svg></a>
+                <a href="https://www.youtube.com/" target="_blank" aria-label="Happy Birthday Circle on YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.5 7.2a2.8 2.8 0 0 0-2-2C18.8 4.7 12 4.7 12 4.7s-6.8 0-8.5.5a2.8 2.8 0 0 0-2 2C1 8.9 1 12 1 12s0 3.1.5 4.8a2.8 2.8 0 0 0 2 2c1.7.5 8.5.5 8.5.5s6.8 0 8.5-.5a2.8 2.8 0 0 0 2-2c.5-1.7.5-4.8.5-4.8s0-3.1-.5-4.8zM9.8 15.1V8.9l5.7 3.1z"></path></svg></a>
+            </div>
+            <p class="footer__copy">&copy; <span class="footer__year"></span> Happy Birthday Circle &middot; Louisville, KY</p>
+        </div>
+    </footer>
+</body>
+
+</html>

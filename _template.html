@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Title — Happy Birthday Circle</title>
+    <meta name="description" content="One sentence about this page.">
+    <link rel="icon" href="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/3be2e130-9b02-40bb-b678-182f1e5423e7/favicon.ico?format=100w">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <nav>
+        <div class="row nav__row">
+            <a href="index.html" class="nav__logo"><img src="assets/logo_final_hires_v2.png" alt="Happy Birthday Circle logo"></a>
+            <div class="nav__links">
+                <a href="index.html" class="nav__link">Home</a>
+                <a href="about.html" class="nav__link">About Us</a>
+                <a href="history.html" class="nav__link">History</a>
+                <a href="news.html" class="nav__link">News Feed</a>
+                <a href="newsletter.html" class="nav__link">Newsletter</a>
+                <a href="contact.html" class="nav__link">Contact</a>
+                <a href="https://secure.lglforms.com/form_engine/s/y7jk3tA9r-qjgYQsFVuW4A" class="btn btn--teal btn--small">Donate</a>
+            </div>
+            <button class="btn__menu" onclick="openMenu()">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+    </nav>
+    <div class="modal">
+        <button class="btn__menu btn__menu--close" onclick="closeMenu()">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <div class="modal__links">
+            <a href="index.html" class="modal__link">Home</a>
+            <a href="about.html" class="modal__link">About Us</a>
+            <a href="history.html" class="modal__link">History</a>
+            <a href="news.html" class="modal__link">News Feed</a>
+            <a href="newsletter.html" class="modal__link">Newsletter</a>
+            <a href="contact.html" class="modal__link">Contact</a>
+            <a href="https://secure.lglforms.com/form_engine/s/y7jk3tA9r-qjgYQsFVuW4A" class="modal__link modal__link--primary">Donate</a>
+        </div>
+    </div>
+    <!-- HEADER: pick a color: header (teal) / header--rose / header--sage. Tall: header--tall. No photo: delete the img + shade lines -->
+    <header class="header header--tall">
+        <img src="https://placehold.co/1600x700/603913/FBF3E6?text=Header+photo" alt="" class="cover cover--sepia">
+        <div class="shade"></div>
+        <div class="header__content">
+            <div class="label label--light"><span class="label__circle"></span>Page Label</div>
+            <h1>Big Page Title</h1>
+            <p>A sentence or two introducing what this page is about.</p>
+        </div>
+    </header>
+    <main>
+        <!-- CENTERED TEXT -->
+        <section id="page-intro">
+            <div class="container">
+                <div class="row__narrow">
+                    <div class="label"><span class="label__circle"></span>Section Label</div>
+                    <h2>Section Heading</h2>
+                    <p>A short centered paragraph.</p>
+                    <a href="#" class="link">Text link &rarr;</a>
+                </div>
+            </div>
+        </section>
+        <!-- TEXT + PICTURE (add split--reverse to swap sides) -->
+        <section id="page-split" class="section--beige">
+            <div class="container">
+                <div class="row split">
+                    <div class="split__text">
+                        <div class="label"><span class="label__circle"></span>Section Label</div>
+                        <h2>Heading Next to a Picture</h2>
+                        <p>A paragraph of text.</p>
+                        <a href="#" class="btn btn--rose">Button</a>
+                    </div>
+                    <div class="split__media">
+                        <img src="https://placehold.co/800x600/F3E3CC/5B5148?text=Your+photo" alt="Describe the photo here">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- CARDS (copy a card to add more) -->
+        <section id="page-cards">
+            <div class="container">
+                <div class="row">
+                    <div class="row__narrow">
+                        <h2>Cards Heading</h2>
+                    </div>
+                    <div class="cards">
+                        <div class="card">
+                            <img src="https://placehold.co/600x400/E4EEEC/1F4B4A?text=Photo" alt="">
+                            <div class="card__text">
+                                <h3>Card Title</h3>
+                                <p>A sentence or two about this item.</p>
+                                <a href="#" class="link">Learn more &rarr;</a>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="https://placehold.co/600x400/E4EEEC/1F4B4A?text=Photo" alt="">
+                            <div class="card__text">
+                                <h3>Card Title</h3>
+                                <p>A sentence or two about this item.</p>
+                                <a href="#" class="link">Learn more &rarr;</a>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card__text">
+                                <h3>Card Without a Picture</h3>
+                                <p>Delete the img line and the card is just text.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- QUOTE ON A PHOTO BAND -->
+        <section class="closing">
+            <img src="https://placehold.co/1600x500/603913/FBF3E6?text=Band+photo" alt="" class="cover cover--sepia">
+            <div class="shade"></div>
+            <div class="row">
+                <div class="divider"><span class="divider__line"></span><span class="divider__circle"></span><span class="divider__line"></span></div>
+                <blockquote>A memorable line or quote to finish the page.</blockquote>
+            </div>
+        </section>
+        <section class="donate">
+            <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/6bb3c153-96e5-453c-af97-40900a6b9f4d/Untitled+design+%281%29.jpg" alt="" class="cover">
+            <div class="shade shade--dark"></div>
+            <div class="row">
+                <h2>Be a part of it.</h2>
+                <p>Now is the time for the community of Louisville to help make the Happy Birthday Circle vision a reality.</p>
+                <a href="https://secure.lglforms.com/form_engine/s/y7jk3tA9r-qjgYQsFVuW4A" class="btn btn--rose">Donate</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="row footer__row">
+            <img src="assets/logo_final_hires_v2.png" alt="Happy Birthday Circle logo" class="footer__logo">
+            <div class="footer__links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="history.html">History</a>
+                <a href="news.html">News Feed</a>
+                <a href="newsletter.html">Newsletter</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer__social">
+                <a href="https://www.facebook.com/happybirthdaypark" target="_blank" aria-label="Happy Birthday Circle on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path transform="translate(0 -2)" d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V11H7v4h3v9h4v-9h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"></path></svg></a>
+                <a href="https://www.instagram.com/happybirthdaycircle/" target="_blank" aria-label="Happy Birthday Circle on Instagram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"></rect><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle><circle cx="17.3" cy="6.7" r="1.3"></circle></svg></a>
+                <a href="https://www.youtube.com/" target="_blank" aria-label="Happy Birthday Circle on YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.5 7.2a2.8 2.8 0 0 0-2-2C18.8 4.7 12 4.7 12 4.7s-6.8 0-8.5.5a2.8 2.8 0 0 0-2 2C1 8.9 1 12 1 12s0 3.1.5 4.8a2.8 2.8 0 0 0 2 2c1.7.5 8.5.5 8.5.5s6.8 0 8.5-.5a2.8 2.8 0 0 0 2-2c.5-1.7.5-4.8.5-4.8s0-3.1-.5-4.8zM9.8 15.1V8.9l5.7 3.1z"></path></svg></a>
+            </div>
+            <p class="footer__copy">&copy; <span class="footer__year"></span> Happy Birthday Circle &middot; Louisville, KY</p>
+        </div>
+    </footer>
+</body>
+
+</html>

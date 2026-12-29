@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Circle</title>
+    <meta name="description" content="Happy Birthday Circle honors sisters Mildred Jane Hill and Patty Smith Hill, who wrote the Happy Birthday song in Louisville, with a new park and playground at Waterfront Park.">
+    <link rel="icon" href="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/3be2e130-9b02-40bb-b678-182f1e5423e7/favicon.ico?format=100w">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <nav>
+        <div class="row nav__row">
+            <a href="index.html" class="nav__logo"><img src="assets/logo_final_hires_v2.png" alt="Happy Birthday Circle logo"></a>
+            <div class="nav__links">
+                <a href="index.html" class="nav__link nav__link--active">Home</a>
+                <a href="about.html" class="nav__link">About Us</a>
+                <a href="history.html" class="nav__link">History</a>
+                <a href="news.html" class="nav__link">News Feed</a>
+                <a href="newsletter.html" class="nav__link">Newsletter</a>
+                <a href="contact.html" class="nav__link">Contact</a>
+                <a href="https://secure.lglforms.com/form_engine/s/y7jk3tA9r-qjgYQsFVuW4A" class="btn btn--teal btn--small">Donate</a>
+            </div>
+            <button class="btn__menu" onclick="openMenu()">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+    </nav>
+    <div class="modal">
+        <button class="btn__menu btn__menu--close" onclick="closeMenu()">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <div class="modal__links">
+            <a href="index.html" class="modal__link">Home</a>
+            <a href="about.html" class="modal__link">About Us</a>
+            <a href="history.html" class="modal__link">History</a>
+            <a href="news.html" class="modal__link">News Feed</a>
+            <a href="newsletter.html" class="modal__link">Newsletter</a>
+            <a href="contact.html" class="modal__link">Contact</a>
+            <a href="https://secure.lglforms.com/form_engine/s/y7jk3tA9r-qjgYQsFVuW4A" class="modal__link modal__link--primary">Donate</a>
+        </div>
+    </div>
+    <header class="hero">
+        <picture>
+            <source media="(max-width: 640px)" srcset="assets/hero-mobile.jpg">
+            <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/40c213b5-c1c0-4fe4-b4a7-61f7dc3a869c/mandp.jpg" alt="Mildred Jane Hill and Patty Smith Hill" class="cover hero__photo hero__photo--active">
+        </picture>
+        <img src="assets/slide-1.jpg" alt="Musicians play beside giant puppets of Mildred and Patty Hill" class="cover hero__photo hero__photo--top">
+        <div class="shade shade--hero"></div>
+        <div class="row">
+            <div class="label label--light"><span class="label__circle"></span>Louisville, Kentucky</div>
+            <h1>A place to celebrate</h1>
+            <p>Did you know the Happy Birthday song was written in Louisville? Two sisters, Mildred Jane Hill and Patty Smith Hill, composed the song that has been sung more often and in more places than any other song in the world. The importance of the Hill sisters, however, goes beyond their greatest musical hit &mdash; they were influencers in other important ways, most notably in the field of education.</p>
+            <p>Now the Happy Birthday Circle is partnering with Waterfront Park to build a playground and place for everyone to celebrate birthdays &mdash; all in Patty and Mildred&rsquo;s honor. Be a part of it and join the fun!</p>
+        </div>
+    </header>
+    <main>
+        <section id="home-history">
+            <div class="container">
+                <div class="row">
+                    <div class="history__text">
+                        <div class="label"><span class="label__circle"></span>History</div>
+                        <h2>The sisters behind the song</h2>
+                        <p>Known for writing the Happy Birthday Song, Patty and Mildred Hill were sisters destined to change the world. Their work serves as a testament to the city of Louisville and its dedication to social improvement &mdash; a message that the Happy Birthday Circle strives to continue.</p>
+                        <a href="history.html" class="link">Learn more &rarr;</a>
+                    </div>
+                    <div class="gallery">
+                        <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/af333e76-8ae2-419b-8615-cdc24c2f9cd9/patty+and+mildred.jpg" alt="Patty and Mildred Hill" class="gallery__main">
+                        <div class="gallery__thumbs">
+                            <button class="gallery__thumb gallery__thumb--active" onclick="showPhoto(this)"><img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/af333e76-8ae2-419b-8615-cdc24c2f9cd9/patty+and+mildred.jpg?format=300w" alt=""></button>
+                            <button class="gallery__thumb" onclick="showPhoto(this)"><img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/1f900946-46cd-4254-a1b8-26e53978e5fe/HB+video.jpg?format=300w" alt=""></button>
+                            <button class="gallery__thumb" onclick="showPhoto(this)"><img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/97a063bb-7c82-43e3-be23-779b4943f820/Slide+2.jpg?format=300w" alt=""></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="divider"><span class="divider__line"></span><img src="assets/logo-balloons.png" alt="" class="divider__balloons"><span class="divider__line"></span></div>
+        <section id="home-news" class="section--beige">
+            <div class="container">
+                <div class="row__narrow">
+                    <div class="label"><span class="label__circle"></span>In the News</div>
+                    <h2>Sharing the sisters&rsquo; legacy</h2>
+                    <p>Part of our mission is to share the legacy of the Hill Sisters widely in our community and beyond. Take a look at some of the past events and news stories to learn more about our goals and the sisters&rsquo; impact.</p>
+                    <a href="news.html" class="link">See the Stories &rarr;</a>
+                </div>
+            </div>
+        </section>
+        <section id="home-subscribe">
+            <div class="container">
+                <div class="row subscribe">
+                    <div class="subscribe__ring"><div></div></div>
+                    <div class="subscribe__text">
+                        <div class="label label--light"><span class="label__circle"></span>Stay In The Loop</div>
+                        <h2>Join the Circle</h2>
+                        <p>Stay up to date with the Happy Birthday Circle's latest updates, event invitations and monthly newsletters delivered straight to your inbox. Join the Celebration!</p>
+                    </div>
+                    <form onsubmit="subscribe(event)" novalidate>
+                        <input type="text" name="FNAME" placeholder="First name" aria-label="First name" required>
+                        <input type="email" name="EMAIL" placeholder="Email address" aria-label="Email address" required>
+                        <button type="submit" class="btn btn--rose">Subscribe</button>
+                        <p class="form__status"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <section class="donate">
+            <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/6bb3c153-96e5-453c-af97-40900a6b9f4d/Untitled+design+%281%29.jpg" alt="" class="cover">
+            <div class="shade shade--dark"></div>
+            <div class="row">
+                <h2>Be a part of it.</h2>
+                <p>Now is the time for the community of Louisville to help make the Happy Birthday Circle vision a reality. Sign up for our email list! Donate your time or money! We would love your support! Be a part of the Hill Sisters&rsquo; legacy.</p>
+                <a href="https://secure.lglforms.com/form_engine/s/y7jk3tA9r-qjgYQsFVuW4A" class="btn btn--rose">Donate</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="row footer__row">
+            <img src="assets/logo_final_hires_v2.png" alt="Happy Birthday Circle logo" class="footer__logo">
+            <div class="footer__links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="history.html">History</a>
+                <a href="news.html">News Feed</a>
+                <a href="newsletter.html">Newsletter</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer__social">
+                <a href="https://www.facebook.com/happybirthdaypark" target="_blank" aria-label="Happy Birthday Circle on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path transform="translate(0 -2)" d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V11H7v4h3v9h4v-9h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"></path></svg></a>
+                <a href="https://www.instagram.com/happybirthdaycircle/" target="_blank" aria-label="Happy Birthday Circle on Instagram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"></rect><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle><circle cx="17.3" cy="6.7" r="1.3"></circle></svg></a>
+                <a href="https://www.youtube.com/" target="_blank" aria-label="Happy Birthday Circle on YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.5 7.2a2.8 2.8 0 0 0-2-2C18.8 4.7 12 4.7 12 4.7s-6.8 0-8.5.5a2.8 2.8 0 0 0-2 2C1 8.9 1 12 1 12s0 3.1.5 4.8a2.8 2.8 0 0 0 2 2c1.7.5 8.5.5 8.5.5s6.8 0 8.5-.5a2.8 2.8 0 0 0 2-2c.5-1.7.5-4.8.5-4.8s0-3.1-.5-4.8zM9.8 15.1V8.9l5.7 3.1z"></path></svg></a>
+            </div>
+            <p class="footer__copy">&copy; <span class="footer__year"></span> Happy Birthday Circle &middot; Louisville, KY</p>
+        </div>
+    </footer>
+</body>
+
+</html>

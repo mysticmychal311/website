@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us — Happy Birthday Circle</title>
+    <meta name="description" content="Meet the mission and the board of directors behind the Happy Birthday Circle in Louisville, Kentucky.">
+    <link rel="icon" href="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/3be2e130-9b02-40bb-b678-182f1e5423e7/favicon.ico?format=100w">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <nav>
+        <div class="row nav__row">
+            <a href="index.html" class="nav__logo"><img src="assets/logo_final_hires_v2.png" alt="Happy Birthday Circle logo"></a>
+            <div class="nav__links">
+                <a href="index.html" class="nav__link">Home</a>
+                <a href="about.html" class="nav__link nav__link--active">About Us</a>
+                <a href="history.html" class="nav__link">History</a>
+                <a href="news.html" class="nav__link">News Feed</a>
+                <a href="newsletter.html" class="nav__link">Newsletter</a>
+                <a href="contact.html" class="nav__link">Contact</a>
+                <a href="https://secure.lglforms.com/form_engine/s/y7jk3tA9r-qjgYQsFVuW4A" class="btn btn--teal btn--small">Donate</a>
+            </div>
+            <button class="btn__menu" onclick="openMenu()">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+    </nav>
+    <div class="modal">
+        <button class="btn__menu btn__menu--close" onclick="closeMenu()">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <div class="modal__links">
+            <a href="index.html" class="modal__link">Home</a>
+            <a href="about.html" class="modal__link">About Us</a>
+            <a href="history.html" class="modal__link">History</a>
+            <a href="news.html" class="modal__link">News Feed</a>
+            <a href="newsletter.html" class="modal__link">Newsletter</a>
+            <a href="contact.html" class="modal__link">Contact</a>
+            <a href="https://secure.lglforms.com/form_engine/s/y7jk3tA9r-qjgYQsFVuW4A" class="modal__link modal__link--primary">Donate</a>
+        </div>
+    </div>
+    <header class="header">
+        <div class="cover cover--pattern cover--sepia"></div>
+        <div class="shade shade--teal"></div>
+        <div class="header__content">
+            <h1>About Us</h1>
+            <p>The Happy Birthday Circle is a Louisville nonprofit run by volunteers who care about the Hill sisters&rsquo; and want to share their story with the community.</p>
+        </div>
+    </header>
+    <main>
+        <section id="about-mission">
+            <div class="container">
+                <div class="row">
+                    <div class="mission__images">
+                        <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/6c1125b3-8cc8-4113-9c46-47c57638b47c/Slide+29.jpg?format=1000w" alt="Happy Birthday Circle presentation slide">
+                        <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/9ad1561d-f2b9-44f9-aeed-6fe30fce5aa9/Slide+30.png?format=1000w" alt="Happy Birthday Circle presentation slide">
+                    </div>
+                    <div class="mission__text">
+                        <h2>Our Mission</h2>
+                        <blockquote class="mission__quote">To celebrate the legacy of Patty Smith Hill and Mildred Jane Hill &mdash; composers of the Happy Birthday song &mdash; and to showcase their enduring influence on child development, education, music, and the role women have played in shaping Louisville&rsquo;s history and strengthening its communities.</blockquote>
+                        <a href="history.html" class="link">Read the sisters&rsquo; history &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="divider"><span class="divider__line"></span><img src="assets/logo-balloons.png" alt="" class="divider__balloons"><span class="divider__line"></span></div>
+        <section id="about-board">
+            <div class="container">
+                <div class="row">
+                    <div class="row__narrow">
+                        <h2>Board of Directors</h2>
+                        <p>The volunteers who guide the Happy Birthday Circle and its mission to celebrate the legacy of Patty Smith Hill and Mildred Jane Hill.</p>
+                    </div>
+                    <ul class="members">
+                        <li class="member">
+                            <div class="member__info">
+                                <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/c68cdf5b-89a2-467e-88b0-de02175739be/maria.jpg?format=500w" alt="Maria Whitley" class="member__photo">
+                                <h4 class="member__name">Maria Whitley</h4>
+                                <p class="member__role">President</p>
+                            </div>
+                        </li>
+                        <li class="member">
+                            <div class="member__info">
+                                <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/3a9732d0-4732-4f93-9795-55c101bad8c4/ken.jpg?format=500w" alt="Ken Jobst" class="member__photo">
+                                <h4 class="member__name">Ken Jobst</h4>
+                                <p class="member__role">Vice President</p>
+                            </div>
+                        </li>
+                        <li class="member">
+                            <div class="member__info">
+                                <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/0b2b1c9c-5982-4e4c-836d-a594a0b0187a/41427.jpg?format=500w" alt="Melody Bailey" class="member__photo">
+                                <h4 class="member__name">Melody Bailey</h4>
+                                <p class="member__role">Treasurer</p>
+                            </div>
+                        </li>
+                        <li class="member">
+                            <div class="member__info">
+                                <img src="assets/april.jpg" alt="April Schweinhart" class="member__photo">
+                                <h4 class="member__name">April Schweinhart</h4>
+                                <p class="member__role">Secretary</p>
+                            </div>
+                        </li>
+                        <li class="member">
+                            <div class="member__info">
+                                <img src="assets/Elizabeth R.jpg" alt="Elizabeth Rightmyer" class="member__photo">
+                                <h4 class="member__name">Elizabeth Rightmyer</h4>
+                                <p class="member__role">Capital Campaign Committee Chair</p>
+                            </div>
+                        </li>
+                        <li class="member">
+                            <div class="member__info">
+                                <img src="assets/gary.jpg" alt="Gary Barch" class="member__photo">
+                                <h4 class="member__name">Gary Barch</h4>
+                                <p class="member__role">Finance Committee</p>
+                            </div>
+                        </li>
+                        <li class="member">
+                            <div class="member__info">
+                                <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/bca2584f-ea15-4f47-9688-e2576c6d4c20/jessica.jpg?format=500w" alt="Jessica Dawkins" class="member__photo">
+                                <h4 class="member__name">Jessica Dawkins</h4>
+                                <p class="member__role">Marketing Committee</p>
+                            </div>
+                        </li>
+                        <li class="member">
+                            <div class="member__info">
+                                <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/4edbacdc-477f-4ebb-bada-d1f157dcb49a/hopkins-kathryn-1801178819.jpg?format=500w" alt="Kathryn Hopkins" class="member__photo">
+                                <h4 class="member__name">Kathryn Hopkins</h4>
+                                <p class="member__role">Marketing Committee</p>
+                            </div>
+                        </li>
+                        <li class="member">
+                            <div class="member__info">
+                                <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/d74ecde7-14ae-4233-ad87-e5f3de70c4cc/HBC_FC-Vert-Tag.png?format=500w" alt="" class="member__photo member__photo--logo">
+                                <h4 class="member__name">Barbara Nichols</h4>
+                                <p class="member__role">Board Member</p>
+                            </div>
+                        </li>
+                        <li class="member">
+                            <div class="member__info">
+                                <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/81476e72-2d36-4b8d-83be-4650c7f40d84/A838508A-BFD0-4D9A-B2E9-0237AC780049.jpg?format=500w" alt="Lynn Macrae" class="member__photo">
+                                <h4 class="member__name">Lynn Macrae</h4>
+                                <p class="member__role">Board Member</p>
+                            </div>
+                        </li>
+                        <li class="member">
+                            <div class="member__info">
+                                <img src="assets/Erin Coyle.png" alt="Erin Coyle" class="member__photo">
+                                <h4 class="member__name">Erin Coyle</h4>
+                                <p class="member__role">Board Member</p>
+                            </div>
+                        </li>
+                        <li class="member">
+                            <div class="member__info">
+                                <img src="assets/marisa.jpg" alt="Marisa Daihl" class="member__photo">
+                                <h4 class="member__name">Marisa Daihl</h4>
+                                <p class="member__role">Board Member</p>
+                            </div>
+                        </li>
+                        <li class="member">
+                            <div class="member__info">
+                                <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/c9163330-adfc-48a1-a3a3-c744f8fae18d/terri-connolly.jpg?format=500w" alt="Terri Connolly" class="member__photo">
+                                <h4 class="member__name">Terri Connolly</h4>
+                                <p class="member__role">Advisory Board Member</p>
+                            </div>
+                        </li>
+                        <li class="member">
+                            <div class="member__info">
+                                <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/79e6f0d2-9f54-4a63-85e7-1528f1251d6f/maggie.jpg?format=500w" alt="Maggie Harlow" class="member__photo">
+                                <h4 class="member__name">Maggie Harlow</h4>
+                                <p class="member__role">Advisory Board Member</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="donate">
+            <img src="https://images.squarespace-cdn.com/content/v1/62f16c0cdd17d1288c6bf7a8/6bb3c153-96e5-453c-af97-40900a6b9f4d/Untitled+design+%281%29.jpg" alt="" class="cover">
+            <div class="shade shade--dark"></div>
+            <div class="row">
+                <h2>Be a part of it.</h2>
+                <p>Now is the time for the community of Louisville to help make the Happy Birthday Circle vision a reality. Donate your time or money &mdash; we would love your support!</p>
+                <a href="https://secure.lglforms.com/form_engine/s/y7jk3tA9r-qjgYQsFVuW4A" class="btn btn--rose">Donate</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="row footer__row">
+            <img src="assets/logo_final_hires_v2.png" alt="Happy Birthday Circle logo" class="footer__logo">
+            <div class="footer__links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="history.html">History</a>
+                <a href="news.html">News Feed</a>
+                <a href="newsletter.html">Newsletter</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer__social">
+                <a href="https://www.facebook.com/happybirthdaypark" target="_blank" aria-label="Happy Birthday Circle on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path transform="translate(0 -2)" d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V11H7v4h3v9h4v-9h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"></path></svg></a>
+                <a href="https://www.instagram.com/happybirthdaycircle/" target="_blank" aria-label="Happy Birthday Circle on Instagram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"></rect><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle><circle cx="17.3" cy="6.7" r="1.3"></circle></svg></a>
+                <a href="https://www.youtube.com/" target="_blank" aria-label="Happy Birthday Circle on YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.5 7.2a2.8 2.8 0 0 0-2-2C18.8 4.7 12 4.7 12 4.7s-6.8 0-8.5.5a2.8 2.8 0 0 0-2 2C1 8.9 1 12 1 12s0 3.1.5 4.8a2.8 2.8 0 0 0 2 2c1.7.5 8.5.5 8.5.5s6.8 0 8.5-.5a2.8 2.8 0 0 0 2-2c.5-1.7.5-4.8.5-4.8s0-3.1-.5-4.8zM9.8 15.1V8.9l5.7 3.1z"></path></svg></a>
+            </div>
+            <p class="footer__copy">&copy; <span class="footer__year"></span> Happy Birthday Circle &middot; Louisville, KY</p>
+        </div>
+    </footer>
+</body>
+
+</html>
